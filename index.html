@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>SportzDen – Watch it. Play it. Live it.</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./images/loader.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+    <div class="pre" aria-hidden="true">
+        <div><i></i><b>0</b>
+            <p>Warming up the Den</p>
+        </div>
+    </div>
+    <div class="cur" aria-hidden="true"></div>
+
+    <nav>
+        <div class="wrap"><a href="#home" class="logo">
+                <img src="./images/SportzDen.png">
+            </a>
+            <div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a
+                    href="#partner">Partner with us</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
+            </div>
+            <a href="#app" class="btn">Get the app</a><button class="mb" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mm"><i></i><i></i></button>
+        </div>
+    </nav>
+    <div class="mm" id="mm" aria-hidden="true" inert>
+        <div role="navigation" aria-label="Mobile">
+            <div class="mi"><a href="#home">Home</a></div>
+            <div class="mi"><a href="#about">About</a></div>
+            <div class="mi"><a href="#services">Services</a></div>
+            <div class="mi"><a href="#partner">Partner with us</a></div>
+            <div class="mi"><a href="#careers">Careers</a></div>
+            <div class="mi"><a href="#contact">Contact</a></div>
+        </div>
+        <div class="mf"><a href="#app" class="btn">Get the app</a><span>Every game. One app.</span></div>
+    </div>
+
+    <main id="top">
+        <div class="view" id="v-home">
+            <header class="hero">
+                <svg class="court" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <rect pathLength="1" x="80" y="120" width="1280" height="660" />
+                    <path pathLength="1" d="M720 120V780" />
+                    <circle pathLength="1" cx="720" cy="450" r="130" />
+                    <rect pathLength="1" x="80" y="300" width="200" height="300" />
+                    <rect pathLength="1" x="1160" y="300" width="200" height="300" />
+                </svg>
+                <div class="wrap hgrid">
+                    <div>
+                        <h1 aria-label="Watch it. Play it. Live it.">
+                            <div><span class="w"><span>Watch&nbsp;it.</span></span></div>
+                            <div><span class="w"><span>Play&nbsp;it.</span></span></div>
+                            <div><span class="w"><span>Live&nbsp;it.</span></span></div>
+                        </h1>
+                        <p class="sub">SportzDen is your home for sport. Stream match videos on demand, book a turf or
+                            court near you, and find your next job in sport, all in one app.</p>
+                        <div class="cta"><a href="#app" class="btn">Download the app</a><a href="#watch"
+                                class="btn o">See what’s inside</a></div>
+                    </div>
+                    <div class="stage">
+                        <img class="phone" src="images/dashboard.png" alt="SportzDen app dashboard">
+                        <div class="chip" data-d="40" style="left:2%;top:18%">Book a turf near you</div>
+                        <div class="chip" data-d="-30" style="right:0;top:42%">Apply with a 20s video</div>
+                        <div class="chip" data-d="26" style="left:6%;bottom:12%"><i class="dot"></i>Live matches: soon
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="mq" aria-hidden="true">
+                <div><span>Stream videos</span><span>Book a venue</span><span>Find a sports job</span><span>Join a
+                        tournament</span><span>Get event tickets</span><span>Stream videos</span><span>Book a
+                        venue</span><span>Find a sports job</span><span>Join a tournament</span><span>Get event
+                        tickets</span></div>
+            </div>
+
+            <section class="stream" id="watch">
+                <div class="wrap sgrid">
+                    <div>
+                        <h2 data-split>Sport on your screen, whenever you want it</h2>
+                        <p class="lead">Catch up on matches, moments and stories from the sports you follow. Browse by
+                            sport, search by title, and press play. Save favourites for later and share the best clips
+                            with your squad.</p>
+                        <ul class="feat">
+                            <li><b>On demand</b>A growing library of sports videos, ready when you are.</li>
+                            <li><b>Made for you</b>Pick your favourite sports once and see them first.</li>
+                            <li><b>Full-screen viewing</b>Play, pause, skip ahead and go full screen.</li>
+                            <li><b>Live matches <span class="soon">Soon</span></b>Live streams, live scores and
+                                real-time match stats.</li>
+                        </ul>
+                    </div>
+                    <div class="phone">
+                        <div class="screen">
+                            <img class="scene on" src="images/dashboard.png" alt="SportzDen home">
+                            <img class="scene" src="images/screen-sports.jpg" alt="Select your favorite sports">
+                            <img class="scene" src="images/screen-live.jpg" alt="Live match stream">
+                            <img class="scene" src="images/screen-profile.jpg" alt="User profile">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="hz" id="play">
+                <h2>Everything else you need to play</h2>
+                <div class="track">
+                    <article class="card c1">
+                        <div>
+                            <h3>Book a venue</h3>
+                            <p>Find indoor cricket nets, turfs and courts near you. Check open slots, compare prices and
+                                amenities, and book in a few taps.</p>
+                        </div>
+                        <div class="slots"><span>6 pm</span><span class="on">7 pm</span><span>8 pm</span><span>9
+                                pm</span></div>
+                    </article>
+                    <article class="card c2">
+                        <div>
+                            <h3>Find a sports job</h3>
+                            <p>Apply to roles in sport with your resume and a 20-second video introduction.</p>
+                        </div>
+                        <div class="tm" id="tm">0:00</div>
+                    </article>
+                    <article class="card c3">
+                        <div>
+                            <h3>Join a tournament</h3>
+                            <p>Register your team, add players and track every fixture.</p>
+                        </div>
+                        <div class="br"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    </article>
+                    <article class="card c4">
+                        <div>
+                            <h3>Get event tickets</h3>
+                            <p>Discover local and major sports events and book your seats.</p>
+                        </div>
+                        <div class="tk"><span>Your seat</span><span>Confirmed</span></div>
+                    </article>
+                </div>
+                <div class="rail"><i></i></div>
+            </section>
+
+            <section class="why" id="why">
+                <div class="wrap">
+                    <h2 data-split>One app. Every way you love sport.</h2>
+                    <p class="in">Other apps do one thing. SportzDen connects watching, playing, competing and working
+                        in sport, so the match you watch tonight can lead to the game you play tomorrow.</p>
+                    <div class="stack">
+                        <div class="sc" style="--i:0"><b>1</b>
+                            <div>
+                                <h3>Streaming at the heart of it</h3>
+                                <p>SportzDen is a sports streaming platform first. Browse videos by sport, open any
+                                    title for full details and play it full screen. Live matches, live scores and
+                                    interactive features are on the way.</p>
+                            </div>
+                            <img class="sc-img"
+                                src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=500&q=80"
+                                alt="Sports streaming">
+                        </div>
+                        <div class="sc" style="--i:1"><b>2</b>
+                            <div>
+                                <h3>Personalised from the first tap</h3>
+                                <p>Tell us your favourite sports and where you are. Your home screen fills with the
+                                    videos, venues and events that matter to you, not everyone else.</p>
+                            </div>
+                            <img class="sc-img"
+                                src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=600&q=80"
+                                alt="Personalised sports">
+                        </div>
+                        <div class="sc" style="--i:2"><b>3</b>
+                            <div>
+                                <h3>From the screen to the field</h3>
+                                <p>Find a cricket net, football turf, tennis court or badminton court near you, see open
+                                    slots and book on the spot.</p>
+                            </div>
+                            <img class="sc-img"
+                                src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=500&q=80"
+                                alt="Book a turf">
+                        </div>
+                        <div class="sc" style="--i:3"><b>4</b>
+                            <div>
+                                <h3>Careers in sport, made human</h3>
+                                <p>Candidates add a 20-second video so employers meet the person behind the profile.
+                                    Applications land straight in the employer’s inbox.</p>
+                            </div>
+                            <img class="sc-img"
+                                src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=500&q=80"
+                                alt="Careers in sport">
+                        </div>
+                        <div class="sc" style="--i:4"><b>5</b>
+                            <div>
+                                <h3>Clear prices, no surprises</h3>
+                                <p>Every booking shows the slot price, any discount, fees and the total before you pay.
+                                    You get a confirmation the moment it is done.</p>
+                            </div>
+                            <img class="sc-img"
+                                src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=500&q=80"
+                                alt="Clear pricing">
+                        </div>
+                        <div class="sc" style="--i:5"><b>6</b>
+                            <div>
+                                <h3>Built mobile-first, built to scale</h3>
+                                <p>One app for Android and iOS, fast and light on your phone. A modern cloud stack with
+                                    a content delivery network keeps videos loading quickly wherever you are.</p>
+                            </div>
+                            <img class="sc-img"
+                                src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=500&q=80"
+                                alt="Mobile-first">
+                        </div>
+                        <div class="sc" style="--i:6"><b>7</b>
+                            <div>
+                                <h3>A platform that keeps growing</h3>
+                                <p>Tournaments, ticketing, sports news, shorts, live streams and AI highlights are all
+                                    on our roadmap. Join now and grow with us.</p>
+                            </div>
+                            <img class="sc-img"
+                                src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=500&q=80"
+                                alt="Growing platform">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="road" id="road">
+                <div class="wrap">
+                    <h2 data-split>Our journey</h2>
+                    <div class="rl"><i></i></div>
+                    <div class="steps">
+                        <div class="step"><span class="d"></span>
+                            <h3>Launch</h3>
+                            <p>On-demand sports videos, venue booking and sports jobs.</p>
+                        </div>
+                        <div class="step"><span class="d"></span>
+                            <h3>Next</h3>
+                            <p>Tournament management, event registration and ticketing, plus sports news, shorts and
+                                subscriptions.</p>
+                        </div>
+                        <div class="step"><span class="d"></span>
+                            <h3>Coming</h3>
+                            <p>Live match streaming, live scores and stats, and AI-powered highlights and replays.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="app" id="app">
+                <div class="wrap">
+                    <h2 data-split>Your whole sporting life fits in your pocket</h2>
+                    <p>SportzDen is built mobile-first for Android and iOS. Download the app, choose your sports and
+                        start watching in under a minute.</p>
+                    <h3>Ready to step into the Den?</h3>
+                    <div class="store-badges">
+                        <a href="#" class="btn store-btn"><img src="images/playstore.png" alt="Get it on Google Play"
+                                style="height: 120px; width: 280px;"></a>
+                        <a href="#" class="btn store-btn"><img src="images/appstore.png" alt="Download on the App Store"
+                                style="height: 120px; width: 280px;"></a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="pt">
+                <div class="wrap">
+                    <h2 data-split>Grow with SportzDen</h2>
+                    <div class="pg">
+                        <div><b>Content partners</b>Clubs, leagues, academies and creators: put your match videos on
+                            SportzDen today.</div>
+                        <div><b>Venue partners</b>List your turf, nets or courts with photos, pricing and open slots.
+                        </div>
+                        <div><b>Organisers</b>Create tournaments, take registrations and sell tickets from one
+                            dashboard.</div>
+                        <div><b>Employers</b>Post sports jobs and receive applications with resume and 20-second video.
+                        </div>
+                    </div>
+
+                    <div class="faq" id="faq">
+                        <h2 data-split>Questions</h2>
+                        <div class="q"><button aria-expanded="false">What is SportzDen?</button>
+                            <div>
+                                <p>A mobile app for sport. You can stream sports videos, book sports venues and apply
+                                    for sports jobs. Tournaments, ticketing, news and live streaming are coming soon.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="q"><button aria-expanded="false">Can I watch live matches?</button>
+                            <div>
+                                <p>Not yet. Today you can stream our library of sports videos on demand. Live match
+                                    streaming, live scores and live stats are in development. Turn on notifications to
+                                    hear first when they launch.</p>
+                            </div>
+                        </div>
+                        <div class="q"><button aria-expanded="false">Which phones does SportzDen work on?</button>
+                            <div>
+                                <p>Android and iOS.</p>
+                            </div>
+                        </div>
+                        <div class="q"><button aria-expanded="false">How do I book a venue?</button>
+                            <div>
+                                <p>Open Book, find a venue near you, pick a date and time slot, check the booking
+                                    summary and confirm.</p>
+                            </div>
+                        </div>
+                        <div class="q"><button aria-expanded="false">How do I apply for a job?</button>
+                            <div>
+                                <p>Open the job, tap Apply, add your details, upload your resume and record or upload a
+                                    20-second video. Your application goes straight to the employer’s email.</p>
+                            </div>
+                        </div>
+                        <div class="q"><button aria-expanded="false">Which payment methods will you accept?</button>
+                            <div>
+                                <p>UPI, credit and debit cards, and Amazon Pay, as payments roll out.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="view" id="v-about">
+            <header class="ph">
+                <div class="wrap">
+                    <h1>Built by fans, for everyone who loves sport</h1>
+                    <p>SportzDen is a sports platform that brings watching, playing and working in sport into one mobile
+                        app.</p>
+                </div><i class="bar"></i>
+            </header>
+            <section class="sec l">
+                <div class="wrap g2">
+                    <h2 class="sp">Who we are</h2>
+                    <div class="rv">
+                        <p>Today a fan needs one app to watch, another to book a pitch, a third to find events and a job
+                            board to build a career. We are bringing them together in one den.</p>
+                        <p style="margin-top:16px">SportzDen started with a simple question: why is it so hard to stay
+                            close to the game you love? Our answer is an app that lets you stream sports videos, book a
+                            turf for Sunday, apply for a job in sport and, soon, enter a tournament and buy tickets for
+                            the final.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="sec alt">
+                <div class="wrap">
+                    <h2 class="sp">Meet the founder</h2>
+                    <div class="bx fdr rv">
+                        <img class="fp" src="./images/founder.jpeg" alt="Founder of SportzDen"
+                            style="width: auto; height: 400px; object-fit: contain;">
+                        <div>
+                            <h3>Siddharth Mehta</h3>
+                            <p class="tg">Founder, SportzDen</p>
+                            <p>Siddharth leads SportzDen’s mission to make every sport easier to watch, play and build a
+                                life around
+                            </p>
+                            <blockquote>“For fans, players, venues, organisers and employers alike.”</blockquote>
+                            <!-- <p><a href="#" style="font-weight:800;text-decoration:underline">LinkedIn</a></p> -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="sec l">
+                <div class="wrap g2">
+                    <div class="bx red rv">
+                        <h3>Our mission</h3>
+                        <p>To make every sport easier to watch, play and build a life around, for fans, players, venues,
+                            organisers and employers alike.</p>
+                    </div>
+                    <div class="bx navy rv">
+                        <h3>Our vision</h3>
+                        <p>A digital sports ecosystem where anyone can watch live sport, find a place to play, join a
+                            competition and turn their passion into a profession. We are building for millions of fans,
+                            with streaming, community and smart sports technology at the core.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="sec alt">
+                <div class="wrap">
+                    <h2 class="sp">What we stand for</h2>
+                    <div class="g4">
+                        <div class="it rv"><b>Fans first</b>Every feature starts with what makes the game better for the
+                            person watching or playing.</div>
+                        <div class="it rv"><b>Grassroots matters</b>Local turfs, community tournaments and first jobs in
+                            sport deserve the same polish as the big leagues.</div>
+                        <div class="it rv"><b>Built to grow</b>We start focused, prove what works, then scale from local
+                            communities to national audiences.</div>
+                        <div class="it rv"><b>Honest and simple</b>Clear prices, clear slots and clear confirmations. No
+                            surprises.</div>
+                    </div>
+                </div>
+            </section>
+            <section class="sec red">
+                <div class="wrap">
+                    <h2 class="sp">Our journey</h2>
+                    <div class="g3">
+                        <div class="it rv"><b>Launch</b>On-demand sports videos, venue booking and sports jobs.</div>
+                        <div class="it rv"><b>Next</b>Tournament management, event registration and event ticketing,
+                            plus sports news, shorts and subscriptions.</div>
+                        <div class="it rv"><b>Coming</b>Live match streaming, live scores and stats, and AI-powered
+                            highlights and replays.</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="view" id="v-services">
+            <header class="ph">
+                <div class="wrap">
+                    <h1>Everything sport, in one den</h1>
+                    <p>Watch, play, compete and work in sport. Here is everything SportzDen does for you.</p>
+                </div><i class="bar"></i>
+            </header>
+            <section class="sec alt">
+                <div class="wrap">
+                    <h2 class="sp">SportzDen Watch</h2>
+                    <p class="rv" style="max-width:640px;margin:-14px 0 34px"><b>Your sports, on demand. Live is
+                            next.</b> Stream sports videos from the games you love, wherever you are, on your phone.</p>
+                    <div class="g3">
+                        <div class="bx rv">
+                            <img class="svc-img"
+                                src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80"
+                                alt="Sports video library">
+                            <h3>Available now</h3>
+                            <ul class="ul">
+                                <li><b>Video library:</b> browse by sport and category, with titles, descriptions,
+                                    durations and thumbnails</li>
+                                <li><b>Video detail pages:</b> see what a video covers before you press play</li>
+                                <li><b>Smooth player:</b> play, pause, seek and go full screen</li>
+                                <li><b>Search and filter</b> by name or sport</li>
+                                <li><b>Save and share</b> favourites and clips</li>
+                                <li><b>Related videos</b> and <b>alerts</b> for new or featured drops</li>
+                            </ul>
+                        </div>
+                        <div class="bx red rv">
+                            <img class="svc-img"
+                                src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=700&q=80"
+                                alt="Live sports streaming">
+                            <h3>Live streaming <span class="soon">Soon</span></h3>
+                            <ul class="ul">
+                                <li><b>Live matches:</b> from local leagues to big fixtures</li>
+                                <li><b>Live scores and stats</b> alongside the stream</li>
+                                <li><b>Live engagement:</b> chat, reactions, polls and Man of the Match voting</li>
+                                <li><b>Match alerts</b> before kick-off and when your teams go live</li>
+                                <li><b>Viewing options:</b> playback speed, subtitles, multi-language audio, premium
+                                    quality and downloads</li>
+                            </ul>
+                        </div>
+                        <div class="bx navy rv">
+                            <img class="svc-img"
+                                src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=700&q=80"
+                                alt="AI sports highlights">
+                            <h3>AI highlights <span class="soon">Soon</span></h3>
+                            <ul class="ul">
+                                <li><b>Automatic highlights</b> cut for you after the final whistle</li>
+                                <li><b>Smart replays</b> of big plays and turning points</li>
+                                <li><b>AI thumbnails and graphics</b> for every clip</li>
+                                <li><b>Crowd excitement detection</b> finds the loudest moments</li>
+                                <li><b>Smart recommendations:</b> more of what you love</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="rv" style="margin-top:30px"><b>For clubs, leagues and organisers:</b> want your matches on
+                        SportzDen? <a href="#partner" style="text-decoration:underline;font-weight:800">Talk to us</a>
+                        about streaming your games and building your audience.</p>
+                </div>
+            </section>
+            <section class="sec l">
+                <div class="wrap g3">
+                    <div class="bx red rv">
+                        <img class="svc-img"
+                            src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=700&q=80"
+                            alt="Venue booking turf">
+                        <h3>Venue Booking</h3>
+                        <p class="tg">Find your ground. Book your slot.</p>
+                        <p>Book indoor cricket nets, cricket turfs, football turfs, tennis courts, badminton courts and
+                            more, near you.</p>
+                        <ul class="ul">
+                            <li>Find venues near you or search any area</li>
+                            <li>Filter by sport and availability; sort by distance or popularity</li>
+                            <li>See photos, map location, ratings, prices, offers and amenities like parking, washrooms,
+                                showers and seating</li>
+                            <li>Pick a date and slot, review your summary and confirm</li>
+                            <li>Save favourite venues for quick rebooking</li>
+                        </ul>
+                    </div>
+                    <div class="bx navy rv">
+                        <img class="svc-img"
+                            src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=700&q=80"
+                            alt="Sports jobs">
+                        <h3>SportzDen Jobs</h3>
+                        <p class="tg">Turn your passion into a profession.</p>
+                        <p>A job board built for the sports industry, from coaches and trainers to event, venue and
+                            media roles.</p>
+                        <h4>For candidates</h4>
+                        <p>Browse openings, read full details, and apply with your resume and a 20-second video
+                            introduction. You get a confirmation when it’s sent.</p>
+                        <h4>For employers</h4>
+                        <p>Post a role with company details, description, skills, location, experience and salary range.
+                            Applications arrive straight in your inbox.</p>
+                    </div>
+                    <div class="bx rv" style="background:#ECEAE2">
+                        <img class="svc-img"
+                            src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=700&q=80"
+                            alt="Sports tournaments">
+                        <h3>Tournaments <span class="soon">Soon</span></h3>
+                        <p class="tg">Create it. Enter it. Win it.</p>
+                        <ul class="ul">
+                            <li><b>Organisers:</b> create a tournament in three steps: details, registration and rules,
+                                then review and publish</li>
+                            <li><b>Teams and players:</b> browse tournaments, register your team, add players and track
+                                registration and payment</li>
+                            <li><b>Match day:</b> fixtures, standings, results and statistics in one place</li>
+                        </ul>
+                    </div>
+                    <div class="bx rv" style="background:#ECEAE2">
+                        <img class="svc-img"
+                            src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=700&q=80"
+                            alt="Event ticketing">
+                        <h3>Event Ticketing <span class="soon">Soon</span></h3>
+                        <p class="tg">Be there when it happens.</p>
+                        <p>Discover free and paid sports events near you. See the date, time, venue, fee and hosts,
+                            choose your tickets, apply a coupon and pay by UPI, card or Amazon Pay. Your confirmation
+                            arrives in the app and by email.</p>
+                    </div>
+                    <div class="bx rv" style="background:#ECEAE2">
+                        <img class="svc-img"
+                            src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=80"
+                            alt="Sports news and shorts">
+                        <h3>News and Shorts <span class="soon">Soon</span></h3>
+                        <p class="tg">The story behind the score.</p>
+                        <p>Trending headlines, full articles, SportzDen Exclusives, Hero Speak interviews and bite-sized
+                            SportzDen Shorts, filtered to the sports you follow.</p>
+                    </div>
+                    <div class="bx rv" style="background:#ECEAE2">
+                        <img class="svc-img"
+                            src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80"
+                            alt="SportzDen subscriptions">
+                        <h3>Subscriptions <span class="soon">Soon</span></h3>
+                        <p class="tg">Basic, Standard or Premium.</p>
+                        <p>Choose the plan that fits how you watch. Premium unlocks exclusive content and the best
+                            viewing experience.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="view" id="v-partner">
+            <header class="ph">
+                <div class="wrap">
+                    <h1>Grow with SportzDen</h1>
+                    <p>SportzDen puts your venue, event, content or job in front of fans who already love sport. Pick
+                        the partnership that fits you.</p>
+                </div><i class="bar"></i>
+            </header>
+            <section class="sec alt">
+                <div class="wrap g2">
+                    <div class="bx red rv">
+                        <img class="prt-img"
+                            src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=700&q=80"
+                            alt="Content and streaming partners">
+                        <h3>Content and streaming partners</h3>
+                        <p>Clubs, leagues, academies and creators: put your match videos on SportzDen today and be first
+                            in line for live streaming and AI highlights as they launch.</p>
+                        <p><a class="btn" href="#contact" style="background:#fff;color:var(--ball)">Talk to us</a></p>
+                    </div>
+                    <div class="bx rv">
+                        <img class="prt-img"
+                            src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=700&q=80"
+                            alt="Venue partners">
+                        <h3>Venue partners</h3>
+                        <p>List your turf, nets or courts with photos, pricing, offers, amenities and open slots.
+                            Players nearby find you and book directly.</p>
+                        <p><a class="btn" href="#contact">Talk to us</a></p>
+                    </div>
+                    <div class="bx rv">
+                        <img class="prt-img"
+                            src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=700&q=80"
+                            alt="Tournament and event organisers">
+                        <h3>Tournament and event organisers</h3>
+                        <p>Create tournaments, take team registrations and entry fees, and sell tickets from one
+                            dashboard.</p>
+                        <p><a class="btn" href="#contact">Talk to us</a></p>
+                    </div>
+                    <div class="bx navy rv">
+                        <img class="prt-img"
+                            src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=700&q=80"
+                            alt="Employers">
+                        <h3>Employers</h3>
+                        <p>Post sports jobs and receive applications, with resume and 20-second video, by email.</p>
+                        <p><a class="btn" href="#contact">Talk to us</a></p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="view" id="v-careers">
+            <header class="ph">
+                <div class="wrap">
+                    <h1>Build the future of sport with us</h1>
+                    <p>We are a small team with a big game plan: to make streaming, playing and working in sport simple
+                        for millions of fans. If you love sport and love building things, there is a place for you in
+                        the Den.</p>
+                </div><i class="bar"></i>
+            </header>
+            <section class="sec l">
+                <div class="wrap">
+                    <h2 class="sp">Life at SportzDen</h2>
+                    <div class="g4">
+                        <div class="it rv"><b>Play your position</b>Small teams, real ownership. What you build ships to
+                            real fans.</div>
+                        <div class="it rv"><b>Hard problems, fun product</b>Video streaming at scale, real-time
+                            engagement, AI highlights and location-based discovery.</div>
+                        <div class="it rv"><b>Sport is in our culture</b>Match screenings, team games and a shared love
+                            of the game.</div>
+                        <div class="it rv"><b>Grow fast</b>We start with a focused product and scale up. You grow with
+                            it.</div>
+                    </div>
+                </div>
+            </section>
+            <section class="sec alt">
+                <div class="wrap">
+                    <h2 class="sp">Teams we hire for</h2>
+                    <div class="role rv"><b>Video Streaming Engineer</b><em>Engineering</em><span>Video delivery, CDN,
+                            adaptive streaming and the live streaming stack</span></div>
+                    <div class="role rv"><b>Flutter Developer</b><em>Engineering</em><span>The SportzDen app on Android
+                            and iOS</span></div>
+                    <div class="role rv"><b>Backend Developer (Node.js / NestJS)</b><em>Engineering</em><span>APIs for
+                            streaming, bookings, jobs and payments</span></div>
+                    <div class="role rv"><b>AI / ML Engineer (Computer Vision)</b><em>AI</em><span>Automatic highlights,
+                            event detection and smart replays</span></div>
+                    <div class="role rv"><b>UI/UX Designer</b><em>Product</em><span>Fan-first experiences across watch,
+                            book and play</span></div>
+                    <div class="role rv"><b>Sports Content Manager</b><em>Content</em><span>Building the video library,
+                            news and shorts</span></div>
+                    <div class="role rv"><b>Partnerships Manager</b><em>Business</em><span>Onboarding venues, leagues,
+                            organisers and employers</span></div>
+                    <div class="role rv"><b>Community and Social Media Lead</b><em>Marketing</em><span>Growing the
+                            SportzDen fan community</span></div>
+                </div>
+            </section>
+            <section class="sec red">
+                <div class="wrap">
+                    <h2 class="sp">How to apply</h2>
+                    <ol class="stp">
+                        <li class="rv">Pick a role, or send an open application.</li>
+                        <li class="rv">Email your resume to [careers email] with the role in the subject line.</li>
+                        <li class="rv">Add a short note or a 20-second video telling us why you love sport. We practise
+                            what we built.</li>
+                        <li class="rv">We reply within [X] working days.</li>
+                    </ol>
+                    <p class="rv" style="margin-top:34px;max-width:620px"><b>Looking for jobs across the sports
+                            industry?</b> Browse coaching, venue, event and media roles from other employers on
+                        SportzDen Jobs, in the app.</p>
+                </div>
+            </section>
+            <section class="sec" id="career-apply">
+                <div class="wrap cg">
+                    <div>
+                        <span class="kicker">Career Application</span>
+                        <h2 class="sp">Step into the Den and build with us</h2>
+                        <p class="rv" style="margin:18px 0 28px;max-width:480px">Pick a role or submit an open
+                            application. Upload your resume and share a short note or 20-second video telling us why you
+                            love sport.</p>
+                        <ul class="info">
+                            <li><b>Hiring Email</b> siddvm91@gmail.com</li>
+                            <li><b>20-Second Video Pitch</b> Upload a short clip or paste a link — we practise what we
+                                built.</li>
+                            <li><b>Response Time</b> We review every application and reply within a few working days.
+                            </li>
+                        </ul>
+                    </div>
+                    <form class="box f" id="careerForm" onsubmit="return false">
+                        <h3>Apply to join SportzDen</h3>
+                        <p style="margin-bottom:20px;opacity:.75;font-size:15px">Your resume and details go straight to
+                            our hiring inbox.</p>
+                        <div class="career-form-grid">
+                            <input type="text" placeholder="Full name *" required>
+                            <input type="email" placeholder="Email Address *" required>
+                            <input type="tel" placeholder="Mobile number (optional)">
+                            <select required>
+                                <option value="">Select Role *</option>
+                                <option>Video Streaming Engineer</option>
+                                <option>Flutter Developer</option>
+                                <option>Backend Developer (Node.js / NestJS)</option>
+                                <option>AI / ML Engineer (Computer Vision)</option>
+                                <option>UI/UX Designer</option>
+                                <option>Sports Content Manager</option>
+                                <option>Partnerships Manager</option>
+                                <option>Community and Social Media Lead</option>
+                                <option>Open Application</option>
+                            </select>
+                            <label class="file-field">
+                                <span>Resume (PDF, DOC, DOCX — max 5 MB) *</span>
+                                <input type="file" accept=".pdf,.doc,.docx" required>
+                            </label>
+                            <label class="file-field">
+                                <span>20s Video File (MP4/MOV — max 25 MB, optional)</span>
+                                <input type="file" accept=".mp4,.mov,video/*">
+                            </label>
+                        </div>
+                        <input type="url"
+                            placeholder="Or paste 20-second video link (Loom / Drive / YouTube, optional)">
+                        <textarea rows="4" placeholder="Short note: why you love sport & what you'd like to build *"
+                            required></textarea>
+                        <button type="submit" class="btn"
+                            onclick="if(this.form.checkValidity()){this.textContent='Application submitted ✓';this.disabled=true;}">Submit
+                            Application</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+        <div class="view" id="v-contact">
+            <header class="ph">
+                <div class="wrap">
+                    <h1>Let’s talk sport</h1>
+                    <p>Questions about streaming, a booking, a job post or a partnership? Send us a message and the
+                        right team will get back to you within [X] working hours.</p>
+                </div><i class="bar"></i>
+            </header>
+            <section class="sec alt">
+                <div class="wrap g2">
+                    <div class="bx">
+                        <form id="cf" novalidate>
+                            <div class="fld"><label for="f1">Full name</label><input id="f1" required
+                                    autocomplete="name"><span class="er">Please add your name.</span></div>
+                            <div class="fld"><label for="f2">Email</label><input id="f2" type="email" required
+                                    autocomplete="email"><span class="er">Please add a valid email.</span></div>
+                            <div class="fld"><label for="f3">Mobile number (optional)</label><input id="f3" type="tel"
+                                    autocomplete="tel"></div>
+                            <div class="fld"><label for="f4">I am a</label><select id="f4" required>
+                                    <option value="">Select</option>
+                                    <option>Fan / Player</option>
+                                    <option>Venue owner</option>
+                                    <option>Club or league</option>
+                                    <option>Event organiser</option>
+                                    <option>Employer</option>
+                                    <option>Media</option>
+                                    <option>Other</option>
+                                </select><span class="er">Please choose one.</span></div>
+                            <div class="fld"><label for="f5">Topic</label><select id="f5" required>
+                                    <option value="">Select</option>
+                                    <option>Streaming and videos</option>
+                                    <option>Venue booking</option>
+                                    <option>Jobs</option>
+                                    <option>Tournaments and events</option>
+                                    <option>Partnerships</option>
+                                    <option>Careers</option>
+                                    <option>Press</option>
+                                    <option>Other</option>
+                                </select><span class="er">Please choose one.</span></div>
+                            <div class="fld"><label for="f6">Message</label><textarea id="f6" required></textarea><span
+                                    class="er">Please write a message.</span></div>
+                            <div class="fld"><label class="ck"><input type="checkbox" id="f7" required> I agree to be
+                                    contacted about my enquiry.</label><span class="er">Please agree to continue.</span>
+                            </div>
+                            <button class="btn" type="submit">Send message</button>
+                        </form>
+                        <div id="ok" role="status">
+                            <h3>Message sent</h3>
+                            <p>Thanks for reaching out. We have your message and will reply to <b id="em"></b> soon.</p>
+                        </div>
+                    </div>
+                    <div class="rv">
+                        <h2 style="font-size:clamp(34px,4vw,56px);margin-bottom:20px">Reach us directly</h2>
+                        <ul class="ul">
+                            <li><b>Fan support:</b> [support email]</li>
+                            <li><b>Partnerships and streaming:</b> [partners email]</li>
+                            <li><b>Careers:</b> [careers email]</li>
+                            <li><b>Press:</b> [press email]</li>
+                            <li><b>Phone:</b> [phone number], [days and hours]</li>
+                            <li><b>Office:</b> [registered address]</li>
+                        </ul>
+                        <h3 style="font-size:34px;margin:34px 0 10px">Follow SportzDen</h3>
+                        <p><a href="#" style="font-weight:800">Instagram</a> &nbsp; <a href="#"
+                                style="font-weight:800">YouTube</a> &nbsp; <a href="#" style="font-weight:800">X</a>
+                            &nbsp; <a href="#" style="font-weight:800">Facebook</a> &nbsp; <a href="#"
+                                style="font-weight:800">LinkedIn</a></p>
+                        <div class="mapbox" style="margin-top:34px"><svg viewBox="0 0 800 420"
+                                preserveAspectRatio="xMidYMid slice" role="img"
+                                aria-label="Map showing the SportzDen office location">
+                                <rect width="800" height="420" fill="#ECEAE2" />
+                                <path d="M0 310C200 260 300 370 520 330S720 260 800 280V420H0Z" fill="#CFD8E8" />
+                                <rect x="80" y="50" width="180" height="110" rx="18" fill="#CFE3D2" />
+                                <rect x="580" y="60" width="150" height="90" rx="18" fill="#CFE3D2" />
+                                <g stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round">
+                                    <path d="M100 0V250" />
+                                    <path d="M0 330H400" />
+                                    <path d="M700 0V300" />
+                                    <path d="M300 110H800" />
+                                    <path d="M420 200V420" />
+                                </g>
+                                <g stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round">
+                                    <path d="M0 200H800" />
+                                    <path d="M300 0V420" />
+                                    <path d="M560 0V320" />
+                                    <path d="M0 100L430 200" />
+                                </g>
+                                <g transform="translate(300 200)">
+                                    <circle class="pr" r="28" fill="#EE3239" opacity=".28" />
+                                    <g class="pin">
+                                        <path d="M0 0C-28-32-28-66 0-66S28-32 0 0Z" fill="#EE3239" />
+                                        <circle cy="-42" r="10" fill="#fff" />
+                                    </g>
+                                </g>
+                            </svg></div>
+                        <p style="margin-top:16px"><a class="btn"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=SportzDen" target="_blank"
+                                rel="noopener">Open in Google Maps</a></p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="fg">
+                <div><a href="#home" class="logo"><img src="./images/SportzDen White.png"></a>
+                    <p class="ft">Every game. One app.</p><a href="#app" class="btn">Get the app</a>
+                </div>
+                <div>
+                    <h4>Explore</h4><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a
+                        href="#partner">Partner with us</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
+                </div>
+                <div>
+                    <h4>What we do</h4><a href="#services">SportzDen Watch</a><a href="#services">Venue Booking</a><a
+                        href="#services">SportzDen Jobs</a><a href="#services">Tournaments</a><a href="#services">Event
+                        Ticketing</a>
+                </div>
+                <div>
+                    <h4>Follow</h4><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">X</a><a
+                        href="#">Facebook</a><a href="#">LinkedIn</a>
+                </div>
+            </div>
+            <div class="big">Watch it. Play it. Live it.</div>
+            <p>© 2026 Sportzden Pvt Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
