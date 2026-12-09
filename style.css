@@ -265,7 +265,7 @@ nav .wrap {
 }
 
 .hero h1 {
-    font-size: clamp(70px, 13vw, 210px)
+    font-size: clamp(28px, 4vw, 56px)
 }
 
 .hero h1 .w:nth-child(3) span {
@@ -478,6 +478,10 @@ nav .wrap {
     align-items: center
 }
 
+.stream h2 {
+    font-size: clamp(28px, 4vw, 56px)
+}
+
 .stream p.lead {
     max-width: 540px;
     margin: 22px 0 30px;
@@ -672,6 +676,18 @@ img.scene {
     background-image: linear-gradient(180deg, rgba(0, 0, 0, .25), rgba(0, 0, 0, .45)), url('https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=900&q=80')
 }
 
+.c5 {
+    background-color: var(--blue);
+    background-image: linear-gradient(180deg, rgba(0, 0, 0, .25), rgba(0, 0, 0, .45)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80');
+    color: #fff
+}
+
+.c6 {
+    background-color: #1A2F52;
+    background-image: linear-gradient(180deg, rgba(0, 0, 0, .25), rgba(0, 0, 0, .45)), url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=80');
+    color: #fff
+}
+
 .slots {
     display: flex;
     gap: 8px;
@@ -741,6 +757,10 @@ img.scene {
     background: var(--paper);
     color: var(--ptext);
     padding: 130px 0 150px
+}
+
+.why h2 {
+    font-size: clamp(28px, 4vw, 56px)
 }
 
 .why .in {
@@ -835,6 +855,10 @@ img.scene {
     padding: 130px 0
 }
 
+.road h2 {
+    font-size: clamp(28px, 4vw, 56px)
+}
+
 .rl {
     position: relative;
     height: 6px;
@@ -902,7 +926,7 @@ img.scene {
 }
 
 .app h2 {
-    font-size: clamp(44px, 8vw, 130px)
+    font-size: clamp(28px, 4vw, 56px)
 }
 
 .app p {
@@ -928,6 +952,10 @@ img.scene {
     background: #ECEAE2;
     color: var(--ink);
     padding: 110px 0 40px
+}
+
+.pt h2 {
+    font-size: clamp(28px, 4vw, 56px)
 }
 
 .pg {
@@ -1003,7 +1031,7 @@ footer {
 }
 
 .big {
-    font: 400 clamp(60px, 15vw, 240px)/.9 var(--d);
+    font: 400 clamp(28px, 4vw, 56px)/.9 var(--d);
     text-transform: uppercase;
     color: var(--ink);
     margin-bottom: 30px
@@ -1058,7 +1086,7 @@ footer p {
 }
 
 .ph h1 {
-    font-size: clamp(50px, 9vw, 140px);
+    font-size: clamp(28px, 4vw, 56px);
     max-width: 1100px
 }
 
@@ -1103,7 +1131,7 @@ footer p {
 }
 
 .sec h2 {
-    font-size: clamp(36px, 5vw, 72px);
+    font-size: clamp(28px, 4vw, 56px);
     margin-bottom: 34px
 }
 
