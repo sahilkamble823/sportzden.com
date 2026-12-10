@@ -31,6 +31,14 @@
         ScrollTrigger.batch(rv, { start: 'top 92%', once: true, onEnter: function (b) { gsap.to(b, { opacity: 1, y: 0, scale: 1, stagger: .1, duration: .8, ease: 'power3.out' }) } });
         if ($('.pin', r)) gsap.from('.pin', { y: -90, opacity: 0, duration: 1, ease: 'bounce.out', scrollTrigger: { trigger: '.mapbox', start: 'top 80%', once: true } })
     }
+    function openGmail(toEmail, subjectText, bodyText) {
+        var url = 'https://mail.google.com/mail/?view=cm&fs=1'
+            + '&to=' + encodeURIComponent(toEmail)
+            + '&su=' + encodeURIComponent(subjectText)
+            + '&body=' + encodeURIComponent(bodyText);
+        window.open(url, '_blank', 'noopener');
+        return url;
+    }
     var cf = $('#cf');
     if (cf) {
         $$('input,select,textarea', cf).forEach(function (i) { i.addEventListener('input', function () { i.closest('.fld').classList.remove('bad') }) });
@@ -38,7 +46,17 @@
             e.preventDefault(); var bad = null;
             $$('[required]', cf).forEach(function (i) { var b = i.type === 'checkbox' ? !i.checked : !i.value.trim() || (i.type === 'email' && !/^\S+@\S+\.\S+$/.test(i.value)); i.closest('.fld').classList.toggle('bad', b); if (b && !bad) bad = i });
             if (bad) { bad.focus(); return }
-            $('#em').textContent = $('#f2').value; cf.style.display = 'none'; $('#ok').style.display = 'block';
+            var name = $('#f1').value.trim(), email = $('#f2').value.trim(), mobile = $('#f3').value.trim(),
+                role = $('#f4').value, topic = $('#f5').value, msg = $('#f6').value.trim();
+            var body = 'Full Name: ' + name + '\n'
+                + 'Email: ' + email + '\n'
+                + 'Mobile: ' + (mobile || 'N/A') + '\n'
+                + 'I am a: ' + role + '\n'
+                + 'Topic: ' + topic + '\n\n'
+                + 'Message:\n' + msg;
+            var gmailUrl = openGmail('Siddharth@sportzden.com', 'SportzDen Contact - ' + topic + ' - ' + name, body);
+            var okGmail = $('#okGmail'); if (okGmail) okGmail.href = gmailUrl;
+            $('#em').textContent = email; cf.style.display = 'none'; $('#ok').style.display = 'block';
             if (window.gsap && !rm) gsap.from('#ok', { scale: .9, opacity: 0, duration: .7, ease: 'back.out(2)' })
         })
     }
@@ -49,8 +67,6 @@
             if (!careerForm.reportValidity()) return;
 
             var formData = new FormData(careerForm);
-            var email = 'kambles823@gmail.com';
-            var subject = encodeURIComponent('New Career Application');
             var body = '';
 
             formData.forEach(function (value, key) {
@@ -58,13 +74,7 @@
                 body += key + ': ' + val + '\n';
             });
 
-            var gmailLink =
-                'https://mail.google.com/mail/?view=cm&fs=1' +
-                '&to=' + encodeURIComponent(email) +
-                '&su=' + subject +
-                '&body=' + encodeURIComponent(body);
-
-            window.open(gmailLink, '_blank', 'noopener');
+            var gmailLink = openGmail('Siddharth@sportzden.com', 'New Career Application', body);
 
             var btn = $('button[type="submit"]', careerForm), ok = $('#careerOk');
             btn.textContent = 'Application submitted ✓';
