@@ -42,6 +42,41 @@
             if (window.gsap && !rm) gsap.from('#ok', { scale: .9, opacity: 0, duration: .7, ease: 'back.out(2)' })
         })
     }
+    var careerForm = $('#careerForm');
+    if (careerForm) {
+        careerForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (!careerForm.reportValidity()) return;
+
+            var formData = new FormData(careerForm);
+            var email = 'kambles823@gmail.com';
+            var subject = encodeURIComponent('New Career Application');
+            var body = '';
+
+            formData.forEach(function (value, key) {
+                var val = value instanceof File ? (value.name || 'None') : value;
+                body += key + ': ' + val + '\n';
+            });
+
+            var gmailLink =
+                'https://mail.google.com/mail/?view=cm&fs=1' +
+                '&to=' + encodeURIComponent(email) +
+                '&su=' + subject +
+                '&body=' + encodeURIComponent(body);
+
+            window.open(gmailLink, '_blank', 'noopener');
+
+            var btn = $('button[type="submit"]', careerForm), ok = $('#careerOk');
+            btn.textContent = 'Application submitted ✓';
+            if (ok) {
+                ok.style.background = '#e8f5e9';
+                ok.style.color = '#1b5e20';
+                ok.innerHTML = 'Application submitted successfully! <a href="' + gmailLink + '" target="_blank" rel="noopener" style="text-decoration:underline;color:inherit">Open Gmail to send</a>.';
+                ok.style.display = 'block';
+                if (window.gsap && !rm) gsap.from(ok, { scale: .95, opacity: 0, duration: .45, ease: 'power2.out' });
+            }
+        });
+    }
     var mm = $('#mm'), mb = $('.mb'), mtl, mopen = false;
     function mbuild() {
         mtl = gsap.timeline({ paused: true, onReverseComplete: function () { mm.classList.remove('open'); document.body.classList.remove('mo') } })
@@ -144,17 +179,36 @@
         gsap.from($$('.w>span', h), { yPercent: 110, duration: 1, stagger: .06, ease: 'expo.out', scrollTrigger: { trigger: h, start: 'top 85%', once: true } })
     });
 
-    /* pinned streaming spotlight */
-    var items = $$('.feat li'), scenes = $$('.scene'), n = items.length;
-    gsap.set(items.slice(1), { opacity: .3 }); gsap.set(items[0], { opacity: 1 }); gsap.set(scenes.slice(1), { autoAlpha: 0 });
-    var st = gsap.timeline({ scrollTrigger: { trigger: '.stream', start: 'top top', end: '+=2800', pin: true, scrub: .6 }, defaults: { ease: 'none' } });
-    st.fromTo('.bf', { scaleX: 0 }, { scaleX: 1, duration: n }, 0);
-    for (var i = 1; i < n; i++) {
-        st.to(items[i - 1], { opacity: .3, x: 0, duration: .3 }, i - .15).to(items[i], { opacity: 1, x: 14, duration: .3 }, i - .15)
-            .to(scenes[i - 1], { autoAlpha: 0, duration: .25 }, i - .15).to(scenes[i], { autoAlpha: 1, duration: .25 }, i);
+    /* streaming spotlight */
+    var items = $$('.feat li'), scenes = $$('.scene'), activeIdx = 0, timer = null;
+    function showScene(idx) {
+        activeIdx = idx;
+        items.forEach(function (el, j) { el.classList.toggle('on', j === idx); });
+        scenes.forEach(function (sc, j) {
+            sc.classList.toggle('on', j === idx);
+            gsap.to(sc, { autoAlpha: j === idx ? 1 : 0, scale: j === idx ? 1 : 1.02, duration: .45, ease: 'power2.out', overwrite: 'auto' });
+        });
     }
-    st.to({}, { duration: .4 });
-    gsap.to('.stream .phone', { y: -14, yoyo: true, repeat: -1, duration: 2.4, ease: 'sine.inOut' });
+    if (items.length && scenes.length) {
+        gsap.set(scenes.slice(1), { autoAlpha: 0 });
+        showScene(0);
+        items.forEach(function (el, j) {
+            el.addEventListener('click', function () {
+                showScene(j);
+                if (timer) { clearInterval(timer); timer = null; }
+            });
+        });
+        ScrollTrigger.create({
+            trigger: '.stream',
+            start: 'top 75%',
+            end: 'bottom 25%',
+            onEnter: function () { if (!timer) timer = setInterval(function () { showScene((activeIdx + 1) % items.length); }, 3500); },
+            onEnterBack: function () { if (!timer) timer = setInterval(function () { showScene((activeIdx + 1) % items.length); }, 3500); },
+            onLeave: function () { if (timer) { clearInterval(timer); timer = null; } },
+            onLeaveBack: function () { if (timer) { clearInterval(timer); timer = null; } }
+        });
+    }
+    gsap.to('.stream .phone', { y: -10, yoyo: true, repeat: -1, duration: 2.6, ease: 'sine.inOut' });
 
     /* horizontal scroll */
     var tr = $('.track'), dist = function () { return Math.max(0, tr.scrollWidth - innerWidth) };
@@ -172,7 +226,7 @@
     gsap.from('.step', { opacity: 0, y: 40, stagger: .2, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: '.steps', start: 'top 80%', once: true } });
 
     /* CTA headline drifts */
-    gsap.from('.app .btn', { scale: .6, opacity: 0, stagger: .12, duration: .8, ease: 'back.out(2)', scrollTrigger: { trigger: '.app h3', start: 'top 85%', once: true } });
+    gsap.from('.store-badges', { y: 24, opacity: 0, duration: .7, ease: 'power3.out', scrollTrigger: { trigger: '.app h3', start: 'top 85%', once: true } });
     gsap.from('.big', { yPercent: 30, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: 'footer', start: 'top 85%', once: true } });
     addEventListener('load', function () { ScrollTrigger.refresh() });
     H = ScrollTrigger.getAll().filter(function (t) { return t.vars.id !== 'nv' }); anim = true; addEventListener('hashchange', go); go();
